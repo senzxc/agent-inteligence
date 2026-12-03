@@ -8,7 +8,7 @@ class ChangelogService {
   static const _lastSeenVersionKey = 'changelog_last_seen_version';
   static const List<String> latestEntries = [
     'Menambahkan linimasa waktu (dibuat, tenggat, selesai) beserta indikator ketepatan waktu pada detail tugas.',
-    'Memperbarui batas maksiml karakter menjadi 75 untuk judul dan 1.000 untuk deskripsi tugas.',
+    'Memperbarui batas maksimal karakter menjadi 75 untuk judul dan 1.000 untuk deskripsi tugas.',
     'Mengoptimalkan layout halaman detail tugas agar lebih rapi dan responsif.',
   ];
 
